@@ -5,6 +5,7 @@ $price = 4.99;
 $is_online = false;
 echo "Hello {$name}<br>";
 echo "You are {$age} years old<br>";
+
 $x = 10;
 $y = 7;
 $z = $x + $y;
@@ -14,10 +15,24 @@ echo "$t <br>"; // 3
 $counter = 0;
 $counter++;
 echo "$counter <br>"; // 1
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $username = $_POST['username'];
+    $password = $_POST['password'];
+    echo "Username: {$username}<br>";
+}
+
 ?>
 <!DOCTYPE html>
 <html>
 <body>
     <button>Order a pizza</button>
+    <form action="index.php" method="post">
+        <label>Username:</label><br>
+        <input type="text" name="username"><br>
+        <label>Password:</label><br>
+        <input type="password" name="password"><br>
+        <input type="submit" value="Login">
+    </form>
 </body>
 </html>
