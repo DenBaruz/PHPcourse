@@ -22,6 +22,18 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     echo "Username: {$username}<br>";
 }
 
+$number = -5.75;
+echo abs($number); // 5.75
+echo "<br>";
+echo round($number); // -6
+echo "<br>";
+echo pow(2, 3); // 8
+echo "<br>";
+echo sqrt(16); // 4
+echo "<br>";
+echo rand(1, 100); // Случайное число от 1 до 100
+echo "<br>";
+
 ?>
 <!DOCTYPE html>
 <html>
